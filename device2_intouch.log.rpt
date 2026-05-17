@@ -1,0 +1,33 @@
+
+498921 2014-03-11 15:42:26 Boot Start -> 499030 2014-03-11 15:45:08 Boot Complete (162 sec)
+
+===== SUMMARY =====
+Total Boots: 1
+Successful Boots: 1
+Failed Boots: 0
+
+===== SERVICES STARTED =====
+Logging 1.0
+DatabaseInitialize 1.1.0
+MessagingService 1.0
+HealthMonitorService 1.0
+Persistence 1.0
+ConfigurationService 1.0
+ThemingService 1.0
+PortConfigurationService 1.0
+CacheService 1.0
+DeviceIOService 1.0
+GateService 1.0
+AVFeedbackService 1.0
+LandingPadService 1.0
+StagingService 1.0
+ReaderDataService 1.0
+BiometricService 1.0
+StateManager 1.0
+OfflineSmartviewService 1.0
+BellService 1.0
+DatabaseThreads 1.1.0
+SoftLoadService 1.0
+WATCHDOG 1.0
+ProtocolService 1.0
+DiagnosticsService 1.0
